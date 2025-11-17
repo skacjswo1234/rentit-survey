@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="렌트잇 설문조사">
+    <title>렌트잇 설문조사</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 단계 진행 표시기 -->
+    <div class="step-indicator">
+        <div class="step-indicator-container">
+            <div class="step-item" data-step-number="1">
+                <div class="step-circle">1</div>
+                <div class="step-label">구매시기</div>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-item" data-step-number="2">
+                <div class="step-circle">2</div>
+                <div class="step-label">차종선택</div>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-item" data-step-number="3">
+                <div class="step-circle">3</div>
+                <div class="step-label">구매유형</div>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-item" data-step-number="4">
+                <div class="step-circle">4</div>
+                <div class="step-label">연락처</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1단계: 구매시기 선택 -->
+    <div class="step-container" data-step="1">
+        <div class="container">
+            <!-- 로고 -->
+            <div class="logo-section">
+                <img src="images/logo.png" alt="렌트잇 로고" class="logo">
+            </div>
+
+            <!-- 중간 설명 텍스트 -->
+            <div class="main-description">
+                <strong>무보증 / 무선납 즉시출고</strong>
+            </div>
+
+            <!-- 상세 설명 텍스트 -->
+            <div class="detail-description">
+                고객과의 신뢰를 최우선으로 생각합니다.
+            </div>
+
+            <!-- 선택 제목 -->
+            <div class="selection-title">
+                <strong>구매시기를 선택하세요</strong>
+            </div>
+
+            <!-- 선택 항목 리스트 -->
+            <div class="selection-list">
+                <label class="selection-item">
+                    <input type="radio" name="purchase-timing" value="immediate" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">조건맞을 시 즉시출고</span>
+                </label>
+                <label class="selection-item">
+                    <input type="radio" name="purchase-timing" value="1month" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">1개월 이내</span>
+                </label>
+                <label class="selection-item">
+                    <input type="radio" name="purchase-timing" value="3months" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">3개월 이내</span>
+                </label>
+                <label class="selection-item">
+                    <input type="radio" name="purchase-timing" value="6months" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">6개월 이내</span>
+                </label>
+                <label class="selection-item">
+                    <input type="radio" name="purchase-timing" value="undecided" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">미정</span>
+                </label>
+            </div>
+
+            <!-- 다음 버튼 -->
+            <button class="next-button" id="nextButton1" disabled>다음</button>
+        </div>
+    </div>
+
+    <!-- 2단계: 차종 선택 -->
+    <div class="step-container" data-step="2" style="display: none;">
+        <div class="container">
+            <!-- 로고 -->
+            <div class="logo-section">
+                <img src="images/logo.png" alt="렌트잇 로고" class="logo">
+            </div>
+
+            <!-- 선택 제목 -->
+            <div class="selection-title">
+                <strong>문의 차종을 선택하세요.(복수응답가능)</strong>
+            </div>
+
+            <!-- 선택 상세 텍스트 -->
+            <div class="selection-detail-text">
+                해당하는 항목 모두 선택
+            </div>
+
+            <!-- 선택 항목 리스트 -->
+            <div class="selection-list">
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="sportage" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">스포티지</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="sorento" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">쏘렌토</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="santafe" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">싼타페</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="carnival" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">카니발</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="gv80" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">GV80</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="avante" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">아반떼</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="grandeur" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">그랜저</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="ev6" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">EV6</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="morning" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">모닝</span>
+                </label>
+                <label class="selection-item checkbox-item">
+                    <input type="checkbox" name="car-model" value="spark" class="checkbox-input">
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">스파크</span>
+                </label>
+            </div>
+
+            <!-- 다음 버튼 -->
+            <button class="next-button" id="nextButton2" disabled>다음</button>
+        </div>
+    </div>
+
+    <!-- 3단계: 구매유형 선택 -->
+    <div class="step-container" data-step="3" style="display: none;">
+        <div class="container">
+            <!-- 로고 -->
+            <div class="logo-section">
+                <img src="images/logo.png" alt="렌트잇 로고" class="logo">
+            </div>
+
+            <!-- 선택 제목 -->
+            <div class="selection-title">
+                <strong>구매유형을 선택해주세요.</strong>
+            </div>
+
+            <!-- 선택 항목 리스트 -->
+            <div class="selection-list">
+                <label class="selection-item">
+                    <input type="radio" name="purchase-type" value="long-term-rent" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">장기렌트</span>
+                </label>
+                <label class="selection-item">
+                    <input type="radio" name="purchase-type" value="lease" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">리스</span>
+                </label>
+                <label class="selection-item">
+                    <input type="radio" name="purchase-type" value="consultation" class="radio-input">
+                    <span class="radio-custom"></span>
+                    <span class="radio-label">상담 후 결정</span>
+                </label>
+            </div>
+
+            <!-- 다음 버튼 -->
+            <button class="next-button" id="nextButton3" disabled>다음</button>
+        </div>
+    </div>
+
+    <!-- 4단계: 연락처 정보 입력 -->
+    <div class="step-container" data-step="4" style="display: none;">
+        <div class="container">
+            <!-- 로고 -->
+            <div class="logo-section">
+                <img src="images/logo.png" alt="렌트잇 로고" class="logo">
+            </div>
+
+            <!-- 선택 제목 -->
+            <div class="selection-title">
+                <strong>연락처 정보</strong>
+            </div>
+
+            <!-- 선택 상세 텍스트 -->
+            <div class="selection-detail-text">
+                상호명 또는 신청자 성함 / 연락처 / 지역 / 회사명(선택사항)을 적어주세요
+            </div>
+
+            <!-- 문의폼 -->
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="fullname" name="fullname" placeholder="상호명 또는 신청자 성함" required class="form-input">
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="연락처" required class="form-input">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="city" name="city" placeholder="지역" required class="form-input">
+                </div>
+                <div class="form-group">
+                    <input type="text" id="companyname" name="companyname" placeholder="회사명 (선택사항)" class="form-input">
+                </div>
+
+                <!-- 제출 버튼 -->
+                <button type="submit" class="next-button" id="submitButton">문의하기</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
